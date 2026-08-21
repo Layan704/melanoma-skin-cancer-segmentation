@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Secrets
+.env
+*.env
+
+# Large datasets
+data/
+dataset/
+datasets/
+melanoma_cancer_dataset/
+
+# Large model files
+*.h5
+*.hdf5
+*.keras
+*.pth
+*.pt
+
+# Temporary files
+*.tmp
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
